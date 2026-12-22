@@ -204,7 +204,7 @@ Updating automatically...
 ### 🌟 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5082](https://github.com/ChrisTitusTech/winutil/pull/5082) in [ChrisTitusTech/winutil](https://github.com/ChrisTitusTech/winutil)
+1. 🔒 Closed issue [#2](https://github.com/mhdnazrul/CodeforcesSync/issues/2) in [mhdnazrul/CodeforcesSync](https://github.com/mhdnazrul/CodeforcesSync)
 <!--END_SECTION:activity-->
 
 ### 📅 Last Updated
