@@ -204,7 +204,7 @@ Updating automatically...
 ### 🌟 Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#2](https://github.com/mhdnazrul/CodeforcesSync/issues/2) in [mhdnazrul/CodeforcesSync](https://github.com/mhdnazrul/CodeforcesSync)
+1. 🔒 Closed issue [#2](https://github.com/mhdnazrul/CF2Git/issues/2) in [mhdnazrul/CF2Git](https://github.com/mhdnazrul/CF2Git)
 <!--END_SECTION:activity-->
 
 ### 📅 Last Updated
